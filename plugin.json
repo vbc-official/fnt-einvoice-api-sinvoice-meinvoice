@@ -1,0 +1,17 @@
+{
+  "name": "fnt-einvoice-api-sinvoice-meinvoice",
+  "displayName": "Tích hợp API xuất Hóa đơn điện tử tự động (SInvoice, meInvoice, VNPT)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnt-einvoice-api-sinvoice-meinvoice",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tích hợp API xuất Hóa đơn điện tử tự động (SInvoice, meInvoice, VNPT) - Thiết kế luồng tích hợp xuất Hóa đơn điện tử (HĐĐT) tự động theo Nghị định | AI Skill Fintech Việt Nam",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnt-einvoice-api-sinvoice-meinvoice cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnt-einvoice-api-sinvoice-meinvoice"
+  ]
+}
